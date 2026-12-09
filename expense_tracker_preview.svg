@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">RupeeTrack Python expense tracker</title>
+  <desc id="description">A command-line expense tracker preview with a local JSON storage theme.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10243a"/>
+      <stop offset="1" stop-color="#173d4b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#62e6bd"/>
+      <stop offset="1" stop-color="#7ed9f3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" rx="28" fill="url(#background)"/>
+  <circle cx="92" cy="80" r="130" fill="#ffffff" opacity=".035"/>
+  <circle cx="1110" cy="590" r="210" fill="#62e6bd" opacity=".06"/>
+
+  <rect x="76" y="74" width="270" height="42" rx="21" fill="#ffffff" opacity=".1"/>
+  <text x="211" y="102" fill="#a8f3dc" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2" text-anchor="middle">PYTHON | BEGINNER PROJECT</text>
+
+  <text x="76" y="226" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="70" font-weight="700">RupeeTrack</text>
+  <text x="78" y="282" fill="#d5e5ee" font-family="Segoe UI, Arial, sans-serif" font-size="28">Personal Expense Tracker</text>
+  <text x="78" y="350" fill="#b9cbd6" font-family="Segoe UI, Arial, sans-serif" font-size="21">A friendly first project in Python.</text>
+  <text x="78" y="387" fill="#b9cbd6" font-family="Segoe UI, Arial, sans-serif" font-size="21">Track expenses. Learn the fundamentals.</text>
+  <rect x="78" y="438" width="294" height="48" rx="24" fill="url(#accent)"/>
+  <text x="225" y="469" fill="#102b37" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">PYTHON STANDARD LIBRARY ONLY</text>
+
+  <rect x="578" y="108" width="548" height="414" rx="18" fill="#091522" stroke="#52707b" stroke-width="2"/>
+  <path d="M596 108h512a18 18 0 0 1 18 18v40H578v-40a18 18 0 0 1 18-18z" fill="#1e3342"/>
+  <circle cx="610" cy="137" r="7" fill="#fb7185"/>
+  <circle cx="636" cy="137" r="7" fill="#fbbf24"/>
+  <circle cx="662" cy="137" r="7" fill="#62e6bd"/>
+  <text x="852" y="143" fill="#c6d5df" font-family="Segoe UI, Arial, sans-serif" font-size="16" text-anchor="middle">RupeeTrack | expense_tracker.py</text>
+
+  <text x="620" y="205" fill="#7ee7c4" font-family="Consolas, Menlo, monospace" font-size="20">RupeeTrack | Personal Expense Tracker</text>
+  <text x="620" y="250" fill="#d8e6ee" font-family="Consolas, Menlo, monospace" font-size="18">1  Add an expense</text>
+  <text x="620" y="284" fill="#d8e6ee" font-family="Consolas, Menlo, monospace" font-size="18">2  View expenses</text>
+  <text x="620" y="318" fill="#d8e6ee" font-family="Consolas, Menlo, monospace" font-size="18">3  Show total</text>
+  <line x1="620" y1="345" x2="1084" y2="345" stroke="#31495a"/>
+  <text x="620" y="384" fill="#96aebb" font-family="Consolas, Menlo, monospace" font-size="16">1. Add groceries</text>
+  <text x="620" y="418" fill="#96aebb" font-family="Consolas, Menlo, monospace" font-size="16">2. Review your entries</text>
+  <text x="620" y="452" fill="#96aebb" font-family="Consolas, Menlo, monospace" font-size="16">3. See your total</text>
+  <rect x="620" y="475" width="15" height="22" rx="2" fill="#62e6bd"/>
+  <text x="646" y="493" fill="#62e6bd" font-family="Consolas, Menlo, monospace" font-size="16">Saved locally as JSON</text>
+</svg>
